@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /customize.html
+Disallow: /pages/cart.html
+Disallow: /pages/checkout.html
+Disallow: /pages/order-result.html
+Disallow: /pages/account.html
+Disallow: /pages/login.html
+Disallow: /pages/register.html
